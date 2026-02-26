@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alter Schützenhof – Balkan Restaurant Münster</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f6f6f6;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5") center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+
+    header .content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 70px 10%;
+      background: white;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      font-size: 2rem;
+      color: #8b0000;
+    }
+
+    .about p {
+      max-width: 800px;
+    }
+
+    .reviews {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .review {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .review span {
+      font-weight: bold;
+      color: #444;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 25px;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="content">
+    <h1>Alter Schützenhof</h1>
+    <p>100 % Genuss – Balkanische Küche mit Herz in Münster</p>
+  </div>
+</header>
+
+<section class="about">
+  <h2>Über uns</h2>
+  <p>
+    Willkommen im Alten Schützenhof!  
+    Bei uns trifft traditionelle Balkan-Küche auf eine gemütliche Atmosphäre
+    und herzlichen Service. Ob Familienfeier, Geburtstag oder einfach ein
+    entspannter Abend – hier fühlt man sich direkt zuhause.
+  </p>
+</section>
+
+<section>
+  <h2>Was unsere Gäste sagen</h2>
+  <div class="reviews">
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p>„1000 % Genuss – absoluter Geheimtipp!“</p>
+      <span>– Google Rezension</span>
+    </div>
+
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p>„Atmosphäre sehr nett, Essen lecker und Service wunderbar.“</p>
+      <span>– Victoria N.</span>
+    </div>
+
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p>„Sehr schöner Abend, alles TOP, klare Weiterempfehlung.“</p>
+      <span>– Wolfgang H.</span>
+    </div>
+
+    <div class="review">
+      ⭐⭐⭐⭐⭐  
+      <p>„Cosy, clean, warm welcome – great Balkan restaurant.“</p>
+      <span>– Ronald V.</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Infos & Kontakt</h2>
+  <div class="info">
+    <div>
+      <strong>Adresse</strong><br>
+      Hammer Str. 111<br>
+      48153 Münster
+    </div>
+
+    <div>
+      <strong>Öffnungszeiten</strong><br>
+      Mo – So: 17:00 – 22:30<br>
+      Küche bis 21:30
+    </div>
+
+    <div>
+      <strong>Reservierungen</strong><br>
+      Telefonisch oder vor Ort
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>
+    © 2026 <strong>Alter Schützenhof Münster</strong><br>
+    Balkanische Küche · Hammer Str. 111
+  </p>
+</footer>
+
+</body>
+</html>
